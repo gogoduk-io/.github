@@ -23,6 +23,7 @@ Built for developers, startups, and students shipping location features in Vietn
 | --- | --- |
 | [`gogoduk-io/sdk-ts`](https://github.com/gogoduk-io/sdk-ts) | Official TypeScript/JavaScript SDK ([`@gogoduk/sdk`](https://www.npmjs.com/package/@gogoduk/sdk)) — ESM, CJS, and `.d.ts` declarations for Node, Bun, Deno, browsers, and edge runtimes. |
 | [`gogoduk-io/vietnam-address-picker`](https://github.com/gogoduk-io/vietnam-address-picker) | Open-source Next.js + MapLibre GL JS starter featuring Vietnam address autocomplete, draggable pin picker, reverse geocoding, and a secure server-side API proxy. |
+| [`gogoduk-io/mcp-quickstart`](https://github.com/gogoduk-io/mcp-quickstart) | Copy-paste configs & live smoke tests for the hosted GoGoDuk Remote MCP Server (Cursor, Claude Code, Windsurf, VS Code Copilot). |
 
 ---
 
